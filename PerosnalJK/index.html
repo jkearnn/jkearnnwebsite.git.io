@@ -1,0 +1,1154 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>D. Kearney & Sons | Traditional Family Butchers - Cushendall</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Playfair Display for Heritage Headings, Inter for Clean Readability -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        maroon: {
+                            50: '#fdf2f4',
+                            100: '#fce7eb',
+                            200: '#f9d0d9',
+                            300: '#f4a9b9',
+                            400: '#ec7892',
+                            500: '#df4a6e',
+                            600: '#c92954',
+                            700: '#801b32',
+                            800: '#5c1224', /* Primary Brand Maroon matching shopfront & mockup */
+                            900: '#450d1b',
+                            950: '#2d0610',
+                        },
+                        cream: {
+                            50: '#fcfbf9',
+                            100: '#f7f4ee',
+                            200: '#ede6d8',
+                            300: '#dfd3bc',
+                            400: '#cbb694',
+                        },
+                        gold: {
+                            400: '#d4af37',
+                            500: '#b89225',
+                            600: '#997619',
+                        }
+                    },
+                    fontFamily: {
+                        serif: ['"Playfair Display"', 'Georgia', 'serif'],
+                        sans: ['Inter', 'system-ui', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        /* Custom scrollbar and subtle transitions */
+        .page-section {
+            animation: fadeIn 0.35s ease-out;
+        }
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(8px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        .nav-link.active {
+            color: #5c1224;
+            border-bottom: 2px solid #5c1224;
+            font-weight: 700;
+        }
+        /* Subtle wood texture fallback pattern for poster card */
+        .wood-footer {
+            background: repeating-linear-gradient(
+                90deg,
+                #8b5a2b,
+                #8b5a2b 40px,
+                #7a4d22 40px,
+                #7a4d22 42px
+            );
+        }
+    </style>
+</head>
+<body class="bg-cream-50 text-stone-800 font-sans antialiased flex flex-col min-h-screen">
+
+    <!-- STICKY HEADER & TOP INFO BAR (Visible at all times) -->
+    <header class="sticky top-0 z-50 shadow-md bg-white">
+        <!-- Top Maroon Info Bar -->
+        <div class="bg-maroon-800 text-cream-100 text-xs py-2 px-4 border-b border-maroon-900">
+            <div class="max-w-7xl mx-auto flex flex-wrap justify-between items-center gap-2">
+                <div class="flex items-center space-x-4 sm:space-x-6">
+                    <a href="tel:02821771221" class="flex items-center gap-1.5 hover:text-gold-400 transition">
+                        <i data-lucide="phone" class="w-3.5 h-3.5 text-gold-400"></i>
+                        <span>028 2177 1221</span>
+                    </a>
+                    <span class="hidden sm:flex items-center gap-1.5">
+                        <i data-lucide="map-pin" class="w-3.5 h-3.5 text-gold-400"></i>
+                        <span>4 Mill Street, Cushendall, BT44 0RR</span>
+                    </span>
+                </div>
+                <div class="flex items-center space-x-4 text-cream-200">
+                    <span class="hidden md:inline font-medium text-gold-400">Est. 1920 • Four Generations of Quality</span>
+                    <span class="hidden lg:inline">•</span>
+                    <span class="flex items-center gap-1">
+                        <i data-lucide="clock" class="w-3.5 h-3.5 text-gold-400"></i>
+                        <span>Mon–Sat: 8:30am – 5:30pm</span>
+                    </span>
+                </div>
+            </div>
+        </div>
+
+        <!-- Main Navigation Bar -->
+        <nav class="bg-white/95 backdrop-blur-md border-b border-cream-200">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="flex justify-between items-center h-20">
+                    
+                    <!-- Brand Logo (Uploaded image emblem matching D. Kearney & Sons Cushendall tower & bull crest) -->
+<button onclick="navigateTo('home')" class="flex items-center gap-3 text-left group focus:outline-none">
+    <div class="w-12 h-12 sm:w-14 sm:h-14 flex-shrink-0 transition-transform duration-300 group-hover:scale-105">
+        <img
+            src="C:\Users\james\OneDrive\Pictures\Camera Roll\butcgherslogo.png"
+            alt="D. Kearney &amp; Sons Cushendall Est. 1920 crest"
+            class="w-full h-full object-contain"
+        />
+    </div>
+    <div>
+        <div class="font-serif font-bold text-base sm:text-lg md:text-xl tracking-wide text-stone-900 leading-tight border-b-2 border-maroon-800 pb-0.5">
+            D. KEARNEY &amp; SONS
+        </div>
+        <div class="text-[10px] sm:text-xs tracking-[0.28em] uppercase text-stone-600 font-medium pt-0.5 text-center">
+            Cushendall
+        </div>
+    </div>
+</button>
+
+                    <!-- Desktop Navigation Links -->
+                    <div class="hidden lg:flex items-center space-x-6 xl:space-x-7">
+                        <button onclick="navigateTo('home')" data-nav="home" class="nav-link active py-2 text-xs font-semibold uppercase tracking-wider text-stone-700 hover:text-maroon-800 transition">Home</button>
+                        <button onclick="navigateTo('specials')" data-nav="specials" class="nav-link py-2 text-xs font-semibold uppercase tracking-wider text-stone-700 hover:text-maroon-800 transition flex items-center gap-1">
+                            <span>Specials</span>
+                            <span class="w-2 h-2 rounded-full bg-maroon-700 animate-pulse"></span>
+                        </button>
+                        <button onclick="navigateTo('catering')" data-nav="catering" class="nav-link py-2 text-xs font-semibold uppercase tracking-wider text-stone-700 hover:text-maroon-800 transition">Catering</button>
+                        <button onclick="navigateTo('wholesale')" data-nav="wholesale" class="nav-link py-2 text-xs font-semibold uppercase tracking-wider text-stone-700 hover:text-maroon-800 transition">Wholesale</button>
+                        <button onclick="navigateTo('range')" data-nav="range" class="nav-link py-2 text-xs font-semibold uppercase tracking-wider text-stone-700 hover:text-maroon-800 transition">Our Range</button>
+                        <button onclick="navigateTo('locations')" data-nav="locations" class="nav-link py-2 text-xs font-semibold uppercase tracking-wider text-stone-700 hover:text-maroon-800 transition">Locations</button>
+                        <button onclick="navigateTo('contact')" data-nav="contact" class="nav-link py-2 text-xs font-semibold uppercase tracking-wider text-stone-700 hover:text-maroon-800 transition">Contact Us</button>
+                    </div>
+
+                    <!-- CTA Call Button & Mobile Menu Button -->
+                    <div class="flex items-center gap-3">
+                        <a href="tel:02821771221" class="hidden sm:inline-flex items-center gap-2 bg-maroon-800 hover:bg-maroon-900 text-white text-xs font-semibold uppercase tracking-wider px-4 py-2.5 rounded-lg shadow-sm transition">
+                            <i data-lucide="phone-call" class="w-3.5 h-3.5 text-gold-400"></i>
+                            <span>Call Us: 028 2177 1221</span>
+                        </a>
+                        
+                        <button id="mobile-menu-btn" onclick="toggleMobileMenu()" aria-label="Toggle Menu" class="lg:hidden p-2.5 rounded-lg text-maroon-800 hover:bg-cream-100 focus:outline-none">
+                            <i data-lucide="menu" id="menu-icon" class="w-6 h-6"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Mobile Dropdown Navigation -->
+            <div id="mobile-menu" class="hidden lg:hidden bg-white border-t border-cream-200 shadow-xl">
+                <div class="px-4 pt-3 pb-5 space-y-1.5">
+                    <button onclick="navigateTo('home'); toggleMobileMenu()" data-nav-mobile="home" class="block w-full text-left px-3 py-2.5 rounded-lg text-sm font-semibold uppercase tracking-wider bg-maroon-50 text-maroon-800">Home</button>
+                    <button onclick="navigateTo('specials'); toggleMobileMenu()" data-nav-mobile="specials" class="block w-full text-left px-3 py-2.5 rounded-lg text-sm font-semibold uppercase tracking-wider text-stone-700 hover:bg-cream-100">Specials (Weekly Deals)</button>
+                    <button onclick="navigateTo('catering'); toggleMobileMenu()" data-nav-mobile="catering" class="block w-full text-left px-3 py-2.5 rounded-lg text-sm font-semibold uppercase tracking-wider text-stone-700 hover:bg-cream-100">Catering</button>
+                    <button onclick="navigateTo('wholesale'); toggleMobileMenu()" data-nav-mobile="wholesale" class="block w-full text-left px-3 py-2.5 rounded-lg text-sm font-semibold uppercase tracking-wider text-stone-700 hover:bg-cream-100">Wholesale</button>
+                    <button onclick="navigateTo('range'); toggleMobileMenu()" data-nav-mobile="range" class="block w-full text-left px-3 py-2.5 rounded-lg text-sm font-semibold uppercase tracking-wider text-stone-700 hover:bg-cream-100">Our Range</button>
+                    <button onclick="navigateTo('locations'); toggleMobileMenu()" data-nav-mobile="locations" class="block w-full text-left px-3 py-2.5 rounded-lg text-sm font-semibold uppercase tracking-wider text-stone-700 hover:bg-cream-100">Locations</button>
+                    <button onclick="navigateTo('contact'); toggleMobileMenu()" data-nav-mobile="contact" class="block w-full text-left px-3 py-2.5 rounded-lg text-sm font-semibold uppercase tracking-wider text-stone-700 hover:bg-cream-100">Contact Us</button>
+                    <div class="pt-2">
+                        <a href="tel:02821771221" class="flex items-center justify-center gap-2 w-full bg-maroon-800 text-white text-xs font-bold uppercase tracking-wider py-3 rounded-lg">
+                            <i data-lucide="phone" class="w-4 h-4 text-gold-400"></i>
+                            <span>Call Shop: 028 2177 1221</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- MAIN CONTENT CONTAINER -->
+    <main class="flex-grow">
+
+        <!-- =========================================================
+             PAGE 1: HOME PAGE
+        ========================================================== -->
+        <section id="page-home" class="page-section">
+            
+            <!-- Hero Banner matching mockup layout -->
+            <div class="relative bg-stone-900 overflow-hidden">
+                <img 
+                    src="https://s1.geograph.org.uk/geophotos/07/90/24/7902421_94b4f014_1024x1024.jpg" 
+                    onerror="this.src='https://placehold.co/1920x700/3b1d14/f7f4ee?text=D.+Kearney+%26+Sons+Traditional+Butchers'"
+                    alt="Prime Dry-Aged Ribeye Steaks on Wooden Butcher Block" 
+                    class="w-full h-[460px] sm:h-[520px] object-cover object-center opacity-85"
+                >
+                <div class="absolute inset-0 bg-gradient-to-r from-stone-950/75 via-stone-950/35 to-transparent"></div>
+                
+                <div class="absolute inset-0 flex items-center">
+                    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 w-full">
+                        <!-- Maroon Overlay Card from Design -->
+                        <div class="max-w-xl bg-maroon-800/95 backdrop-blur-sm border border-maroon-700/80 rounded-xl p-6 sm:p-9 shadow-2xl text-white">
+                            <h1 class="font-serif text-2xl sm:text-4xl font-bold text-gold-400 tracking-wide">
+                                D. KEARNEY &amp; SONS
+                            </h1>
+                            <p class="text-xs sm:text-sm uppercase tracking-[0.2em] text-cream-100 font-semibold mt-1">
+                                Traditional Family Butchers
+                            </p>
+                            <div class="text-xs text-cream-300 tracking-widest uppercase mt-1 pb-4 border-b border-maroon-700">
+                                Cushendall &bull; Est. 1920
+                            </div>
+                            
+                            <h2 class="text-base sm:text-lg font-semibold text-white mt-4">
+                                Serving the Glens of Antrim for Over 100 Years
+                            </h2>
+                            <p class="text-xs sm:text-sm text-cream-200 mt-1.5 leading-relaxed">
+                                Award-winning local meats, hand-prepared daily with traditional pride, full farm-to-fork traceability, and four generations of craft.
+                            </p>
+
+                            <div class="mt-6 flex flex-wrap gap-3">
+                                <button onclick="navigateTo('range')" class="bg-gold-500 hover:bg-gold-600 text-stone-950 font-bold text-xs uppercase tracking-wider px-5 py-3 rounded-lg shadow transition">
+                                    Explore Our Range
+                                </button>
+                                <button onclick="navigateTo('specials')" class="bg-transparent hover:bg-maroon-700 text-white border border-cream-200/70 font-semibold text-xs uppercase tracking-wider px-5 py-3 rounded-lg transition">
+                                    This Week's Specials
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Our Story Since 1920 (History Section + Space for Images) -->
+            <div class="py-16 sm:py-20 bg-cream-50">
+                <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                    <div class="text-center max-w-2xl mx-auto mb-12">
+                        <h2 class="font-serif text-2xl sm:text-4xl font-bold text-maroon-800 tracking-wide uppercase">
+                            Our Story Since 1920
+                        </h2>
+                        <p class="text-sm sm:text-base text-stone-600 mt-2">
+                            Four Generations of Traditional Craftsmanship in Cushendall
+                        </p>
+                    </div>
+
+                    <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+                        <!-- Image Gallery Space (2 Featured Frames + Upload/Swap Option) -->
+                        <div class="lg:col-span-6 grid grid-cols-1 sm:grid-cols-2 gap-4">
+                            <!-- Photo 1: Historic Maroon Shopfront Space -->
+                            <div class="group relative rounded-xl overflow-hidden shadow-md border-4 border-white bg-stone-200 aspect-[4/5]">
+                                <img 
+                                    id="history-img-1"
+                                    src="C:\Users\james\OneDrive\Pictures\Screenshots\Screenshot 2026-12-11 235426.png" 
+                                    onerror="this.src='https://placehold.co/600x750/5c1224/f7f4ee?text=D.+Kearney+%26+Sons+Shopfront'"
+                                    alt="Traditional Maroon Butcher Shopfront on Mill Street" 
+                                    class="w-full h-full object-cover group-hover:scale-105 transition duration-500"
+                                >
+                                <div class="absolute inset-x-0 bottom-0 bg-gradient-to-t from-stone-950/85 via-stone-950/40 to-transparent p-4">
+                                    <span class="text-xs font-semibold uppercase tracking-wider text-gold-400 block">Mill Street, Cushendall</span>
+                                    <span class="text-xs text-white">Our Historic Family Shopfront</span>
+                                </div>
+                            </div>
+
+                            <!-- Photo 2: Master Butchers at Work -->
+                            <div class="group relative rounded-xl overflow-hidden shadow-md border-4 border-white bg-stone-200 aspect-[4/5]">
+                                <img 
+                                    id="history-img-2"
+                                    src="https://images.unsplash.com/photo-1603048297172-c92544798d5a?auto=format&fit=crop&w=800&q=80" 
+                                    onerror="this.src='https://placehold.co/600x750/3d2b1f/f7f4ee?text=Master+Butchers+Craft'"
+                                    alt="Master Butchers preparing fresh cuts" 
+                                    class="w-full h-full object-cover group-hover:scale-105 transition duration-500"
+                                >
+                                <div class="absolute inset-x-0 bottom-0 bg-gradient-to-t from-stone-950/85 via-stone-950/40 to-transparent p-4">
+                                    <span class="text-xs font-semibold uppercase tracking-wider text-gold-400 block">Hand-Prepared Daily</span>
+                                    <span class="text-xs text-white">Time-Honoured Butchery Skills</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- History Narrative -->
+                        <div class="lg:col-span-6 space-y-5 lg:pl-4">
+                            <p class="text-stone-700 leading-relaxed text-sm sm:text-base">
+                                Established in <strong>1920</strong> in the heart of Cushendall, <strong>D. Kearney &amp; Sons</strong> has proudly served the Glens of Antrim and visitors from near and far for over four generations. What began over a century ago behind our iconic maroon shopfront on Mill Street remains built on the exact same principles today: honest value, personal service, and the finest locally reared meats.
+                            </p>
+                            <p class="text-stone-700 leading-relaxed text-sm sm:text-base">
+                                From our humble beginnings to modern local favourites, we work directly with trusted Antrim farmers to bring you traditional dry-aged beef, Glens hill lamb, award-winning handmade pork sausages, and our famous kitchen-ready oven dishes.
+                            </p>
+                            <p class="text-stone-700 leading-relaxed text-sm sm:text-base">
+                                Hand-selected livestock, artisanal craftsmanship, and complete traceability from farm to fork—every single day.
+                            </p>
+
+                            <!-- Heritage Badge -->
+                            <div class="inline-flex items-center gap-2.5 bg-cream-200/80 border border-cream-300 px-4 py-2 rounded-lg text-xs font-bold uppercase tracking-wider text-maroon-800">
+                                <i data-lucide="award" class="w-4 h-4 text-gold-600"></i>
+                                <span>100+ Years of Quality &bull; Est. 1920</span>
+                            </div>
+
+                            <div class="pt-2 flex flex-wrap gap-3">
+                                <button onclick="openHistoryModal()" class="inline-flex items-center gap-2 border border-maroon-800 text-maroon-800 hover:bg-maroon-800 hover:text-white font-semibold text-xs uppercase tracking-wider px-5 py-3 rounded-lg transition">
+                                    <span>Read Our Full Story</span>
+                                    <i data-lucide="arrow-right" class="w-4 h-4"></i>
+                                </button>
+                                <label class="inline-flex items-center gap-2 bg-cream-200 hover:bg-cream-300 text-stone-800 font-medium text-xs px-4 py-3 rounded-lg cursor-pointer transition" title="Preview your own shop photos in the gallery">
+                                    <i data-lucide="image-plus" class="w-4 h-4 text-maroon-800"></i>
+                                    <span>Customise Gallery Photos</span>
+                                    <input type="file" accept="image/*" class="hidden" onchange="previewCustomShopPhoto(event)">
+                                </label>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- This Week's Specials Strip (Featuring the Instagram 4 Chicken Kiev £8.00 Deal) -->
+            <div class="py-16 bg-cream-200/70 border-y border-cream-300">
+                <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                    <div class="text-center max-w-2xl mx-auto mb-10">
+                        <h2 class="font-serif text-2xl sm:text-3xl font-bold text-maroon-800 tracking-wide uppercase">
+                            This Week's Specials
+                        </h2>
+                        <p class="text-sm text-stone-600 mt-1.5">
+                            Fresh Deals at Our Cushendall Shop &bull; Updated Weekly from Our Facebook
+                        </p>
+                    </div>
+
+                    <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                        <!-- Featured In-Store Special Card: HAMPER 1 £99.99 -->
+                        <div class="bg-white rounded-xl p-5 shadow-md border-2 border-gold-500/80 flex gap-4 items-center relative overflow-hidden">
+                            <div class="absolute top-0 right-0 bg-maroon-800 text-gold-400 text-[10px] font-bold uppercase tracking-wider px-2.5 py-0.5 rounded-bl-lg">
+                                People's Choice!
+                            </div>
+                            <img 
+                                src="C:\Users\james\OneDrive\Pictures\Screenshots\Screenshot 2026-12-11 211437.png" 
+                                onerror="this.src='https://placehold.co/200x200/5c1224/ffffff?text=Hamper+1'"
+                                alt="Hamper 1" 
+                                class="w-24 h-24 sm:w-28 sm:h-28 rounded-lg object-cover flex-shrink-0 shadow-sm"
+                            >
+                            <div>
+                                <h3 class="font-serif font-bold text-lg text-stone-900 leading-snug">HAMPER 1</h3>
+                                <p class="text-xs font-medium text-stone-500 uppercase mt-0.5">5-6KG Turkey, 4lb Gammon, 1 pack of c.sausage, 1 pack of streaky bacon, 1 packet of stuffing, carrots, parshnips & Sprouts.</p>
+                                <div class="text-2xl font-extrabold text-maroon-800 mt-1">ONLY £99.99</div>
+                                <span class="inline-block mt-1.5 bg-cream-200 text-maroon-900 text-[10px] font-bold uppercase tracking-wider px-2.5 py-1 rounded">
+                                    Feeds 12-14 People
+                                </span>
+                            </div>
+                        </div>
+
+                        <!-- HAMPER 2 -->
+                        <div class="bg-white rounded-xl p-5 shadow-sm border border-cream-300 flex gap-4 items-center">
+                            <img 
+                                src="C:\Users\james\OneDrive\Pictures\Screenshots\Screenshot 2026-12-11 211459.png" 
+                                onerror="this.src='https://placehold.co/200x200/5c1224/ffffff?text=Hamper+2'"
+                                alt="Hamper 2" 
+                                class="w-24 h-24 sm:w-28 sm:h-28 rounded-lg object-cover flex-shrink-0 shadow-sm"
+                            >
+                            <div>
+                                <h3 class="font-serif font-bold text-base sm:text-lg text-stone-900 leading-snug">HAMPER 2</h3>
+                                <p class="text-xs text-stone-600 mt-1">6lb Turkey Breast, 4lb Gammon, 1 pack of c.sausage, 1 pack of streaky bacon, 1 packet of stuffing, carrots, parshnips & Sprouts.</p>
+                                <div class="text-xl font-extrabold text-maroon-800 mt-2">Only £79.99</div>
+                            </div>
+                        </div>
+
+                        <!-- HAMPER 3 -->
+                        <div class="bg-white rounded-xl p-5 shadow-sm border border-cream-300 flex gap-4 items-center">
+                            <img 
+                                src="C:\Users\james\OneDrive\Pictures\Screenshots\Screenshot 2026-12-11 211656.png" 
+                                onerror="this.src='https://placehold.co/200x200/5c1224/ffffff?text=Hamper+3'"
+                                alt="Hamper 3" 
+                                class="w-24 h-24 sm:w-28 sm:h-28 rounded-lg object-cover flex-shrink-0 shadow-sm"
+                            >
+                            <div>
+                                <h3 class="font-serif font-bold text-base sm:text-lg text-stone-900 leading-snug">HAMPER 3</h3>
+                                <p class="text-xs text-stone-600 mt-1">4lb Turkey Breast, 2lb Gammon, 1 pack of c.sausage, 1 pack of streaky bacon, 1 packet of stuffing, carrots, parshnips & Sprouts.</p>
+                                <div class="text-xl font-extrabold text-maroon-800 mt-2">ONLY £49.99</div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="text-center mt-8">
+                        <button onclick="navigateTo('specials')" class="inline-flex items-center gap-2 bg-maroon-800 hover:bg-maroon-900 text-white text-xs font-bold uppercase tracking-wider px-6 py-3 rounded-lg shadow transition">
+                            <span>View All Weekly Specials &amp; Poster Deals</span>
+                            <i data-lucide="arrow-right" class="w-4 h-4"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Quick Department Cards (Catering, Wholesale, Our Range) -->
+            <div class="py-14 bg-cream-50">
+                <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                    <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                        <!-- Card 1: Catering -->
+                        <div class="bg-white rounded-xl p-4 shadow-sm border border-cream-200 flex items-center gap-4 hover:shadow-md transition">
+                            <img 
+                                src="https://images.unsplash.com/photo-1555244162-803834f70033?auto=format&fit=crop&w=300&q=80" 
+                                onerror="this.src='https://placehold.co/150x150/5c1224/ffffff?text=Catering'"
+                                alt="Event Catering" 
+                                class="w-20 h-20 rounded-lg object-cover flex-shrink-0"
+                            >
+                            <div>
+                                <h3 class="font-serif font-bold text-base text-maroon-800">CATERING</h3>
+                                <p class="text-xs text-stone-600 mt-0.5">Event catering &amp; family gatherings</p>
+                                <button onclick="navigateTo('catering')" class="mt-2.5 inline-block border border-stone-300 hover:border-maroon-800 hover:text-maroon-800 text-stone-700 text-xs font-semibold px-3 py-1.5 rounded transition">
+                                    View Catering Options
+                                </button>
+                            </div>
+                        </div>
+
+                        <!-- Card 2: Wholesale -->
+                        <div class="bg-white rounded-xl p-4 shadow-sm border border-cream-200 flex items-center gap-4 hover:shadow-md transition">
+                            <img 
+                                src="https://images.unsplash.com/photo-1588168333986-5078d3ae3976?auto=format&fit=crop&w=300&q=80" 
+                                onerror="this.src='https://placehold.co/150x150/5c1224/ffffff?text=Wholesale'"
+                                alt="Wholesale Supply" 
+                                class="w-20 h-20 rounded-lg object-cover flex-shrink-0"
+                            >
+                            <div>
+                                <h3 class="font-serif font-bold text-base text-maroon-800">WHOLESALE</h3>
+                                <p class="text-xs text-stone-600 mt-0.5">Supplying County Antrim's finest venues</p>
+                                <button onclick="navigateTo('wholesale')" class="mt-2.5 inline-block border border-stone-300 hover:border-maroon-800 hover:text-maroon-800 text-stone-700 text-xs font-semibold px-3 py-1.5 rounded transition">
+                                    Wholesale Enquiries
+                                </button>
+                            </div>
+                        </div>
+
+                        <!-- Card 3: Our Range -->
+                        <div class="bg-white rounded-xl p-4 shadow-sm border border-cream-200 flex items-center gap-4 hover:shadow-md transition">
+                            <img 
+                                src="https://images.unsplash.com/photo-1602470520998-f4a52199a3d6?auto=format&fit=crop&w=300&q=80" 
+                                onerror="this.src='https://placehold.co/150x150/5c1224/ffffff?text=Our+Range'"
+                                alt="Our Range of Meats" 
+                                class="w-20 h-20 rounded-lg object-cover flex-shrink-0"
+                            >
+                            <div>
+                                <h3 class="font-serif font-bold text-base text-maroon-800">OUR RANGE</h3>
+                                <p class="text-xs text-stone-600 mt-0.5">Beef, lamb, pork, poultry &amp; deli</p>
+                                <button onclick="navigateTo('range')" class="mt-2.5 inline-block border border-stone-300 hover:border-maroon-800 hover:text-maroon-800 text-stone-700 text-xs font-semibold px-3 py-1.5 rounded transition">
+                                    Browse Our Range
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- =========================================================
+             PAGE 2: SPECIALS (Includes Instagram Poster Recreation)
+        ========================================================== -->
+        <section id="page-specials" class="page-section hidden py-12 sm:py-16 bg-cream-50">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="text-center max-w-2xl mx-auto mb-12">
+                    <span class="text-xs font-bold uppercase tracking-widest text-maroon-700">Fresh In-Store Offers</span>
+                    <h1 class="font-serif text-3xl sm:text-4xl font-bold text-maroon-800 mt-1">THIS WEEK'S SPECIALS</h1>
+                    <p class="text-sm text-stone-600 mt-2">
+                        Follow us on Instagram <strong>@dkearneyandsons</strong> for our latest weekly cash-only counter deals and family meat packs.
+                    </p>
+                </div>
+
+                <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+                    
+                    <!-- Authentic Recreation of User's Attached Instagram Poster -->
+                    <div class="lg:col-span-5">
+                        <div class="rounded-xl overflow-hidden shadow-xl border-4 border-white bg-stone-400 relative">
+                            <!-- Background faded shopfront texture -->
+                            <div class="relative bg-gradient-to-b from-stone-400/95 via-stone-300/95 to-stone-400/95 p-7 sm:p-9 text-center">
+                                <!-- Top Crest & Brand Name -->
+                                <div class="flex flex-col items-center">
+                                    <div class="w-12 h-12 rounded-full border-2 border-stone-900 flex items-center justify-center bg-stone-200/70 mb-1">
+                                        <i data-lucide="landmark" class="w-6 h-6 text-stone-900"></i>
+                                    </div>
+                                    <div class="font-serif font-bold text-sm tracking-wider text-stone-950 border-b border-stone-900 pb-0.5 px-3">
+                                        D.KEARNEY &amp; SONS
+                                    </div>
+                                    <div class="text-[9px] tracking-[0.3em] uppercase text-stone-800 mt-0.5">Cushendall</div>
+                                </div>
+
+                                <!-- Poster Main Offer -->
+                                <div class="my-7">
+                                    <div class="font-serif text-5xl sm:text-6xl font-black text-stone-950 leading-none">HAMPER</div>
+                                    <h2 class="font-serif text-3xl sm:text-4xl font-black text-stone-950 tracking-wide uppercase mt-1">
+                                        1
+                                    </h2>
+                                    <p class="text-xs sm:text-sm font-extrabold text-stone-900 tracking-wider uppercase mt-1.5">
+                                        6KG Turkey, 4lb Gammon, 1 pack of c.sausage, 1 pack of streaky bacon, 1 packet of stuffing, carrots, parsnips &amp; Sprouts
+                                    </p>
+                                    <div class="font-serif text-4xl sm:text-5xl font-black text-white drop-shadow-[0_2px_3px_rgba(0,0,0,0.65)] mt-3">
+                                        £99.99
+                                    </div>
+                                </div>
+
+                                <!-- Decorative Curved Lines & Cash Only Notice -->
+                                <div class="pt-2">
+                                    <div class="w-4/5 mx-auto h-0.5 bg-stone-900 rounded-full mb-1"></div>
+                                    <div class="w-3/5 mx-auto h-0.5 bg-stone-900 rounded-full mb-3"></div>
+                                    <p class="text-xs font-extrabold uppercase tracking-widest text-stone-950">
+                                        ORDER NOW
+                                    </p>
+                                </div>
+                            </div>
+                            <!-- Wood Counter Strip at bottom matching poster -->
+                            <div class="h-5 wood-footer border-t border-stone-700"></div>
+                        </div>
+                        <p class="text-center text-xs text-stone-500 mt-3 flex items-center justify-center gap-1.5">
+                            <i data-lucide="instagram" class="w-3.5 h-3.5 text-maroon-800"></i>
+                            <span>Featured Instagram Weekly Deal &bull; Available while stocks last</span>
+                        </p>
+                    </div>
+
+                    <!-- Other Weekly Counter Deals Grid -->
+                    <div class="lg:col-span-7 grid grid-cols-1 sm:grid-cols-2 gap-5">
+                        <div class="bg-white rounded-xl p-5 shadow-sm border border-cream-200 flex flex-col justify-between">
+                            <div>
+                                <div class="flex justify-between items-start gap-2">
+                                    <span class="bg-maroon-800 text-white text-[10px] font-bold uppercase px-2.5 py-1 rounded">Feeds 8-10</span>
+                                    <span class="font-serif text-xl font-bold text-maroon-800">£79.99</span>
+                                </div>
+                                <h3 class="font-serif font-bold text-lg text-stone-900 mt-3">HAMPER 2</h3>
+                                <p class="text-xs text-stone-600 mt-1.5 leading-relaxed">
+                                    6lb Turkey, 4lb Gammon, 1 pack of c.sausage, 1 pack of streaky bacon, 1 packet of stuffing, carrots, parsnips &amp; Sprouts
+                                </p>
+                            </div>
+                            <button onclick="reserveSpecial('2 Dry-Aged Sirloin Steaks - £12.00')" class="mt-4 w-full py-2 rounded-lg border border-maroon-800 text-maroon-800 hover:bg-maroon-800 hover:text-white text-xs font-semibold uppercase tracking-wider transition">
+                                Reserve for Collection
+                            </button>
+                        </div>
+
+                        <div class="bg-white rounded-xl p-5 shadow-sm border border-cream-200 flex flex-col justify-between">
+                            <div>
+                                <div class="flex justify-between items-start gap-2">
+                                    <span class="bg-maroon-800 text-white text-[10px] font-bold uppercase px-2.5 py-1 rounded">Feeds 10-12</span>
+                                    <span class="font-serif text-xl font-bold text-maroon-800">£94.99</span>
+                                </div>
+                                <h3 class="font-serif font-bold text-lg text-stone-900 mt-3">HAMPER 4</h3>
+                                <p class="text-xs text-stone-600 mt-1.5 leading-relaxed">
+                                    6lb Turkey,4lb Roast Beef, 4lb Gammon, 1 pack of c.sausage, 1 pack of streaky bacon, 1 packet of stuffing, carrots, parsnips &amp; Sprouts
+                                </p>
+                            </div>
+                            <button onclick="reserveSpecial('HAMPER 4 - £94.99')" class="mt-4 w-full py-2 rounded-lg border border-maroon-800 text-maroon-800 hover:bg-maroon-800 hover:text-white text-xs font-semibold uppercase tracking-wider transition">
+                                Reserve for Collection
+                            </button>
+                        </div>
+
+                        <div class="bg-white rounded-xl p-5 shadow-sm border border-cream-200 flex flex-col justify-between">
+                            <div>
+                                <div class="flex justify-between items-start gap-2">
+                                    <span class="bg-gold-500 text-stone-950 text-[10px] font-bold uppercase px-2.5 py-1 rounded">Feeds 4-6</span>
+                                    <span class="font-serif text-xl font-bold text-maroon-800">£49.99</span>
+                                </div>
+                                <h3 class="font-serif font-bold text-lg text-stone-900 mt-3">HAMPER 3</h3>
+                                <p class="text-xs text-stone-600 mt-1.5 leading-relaxed">
+                                    4lb Turkey, 2lb Gammon, 1 pack of c.sausage, 1 pack of streaky bacon, 1 packet of stuffing, carrots, parsnips &amp; Sprouts
+                                </p>
+                            </div>
+                            <button onclick="reserveSpecial('HAMPER 3 - £49.99')" class="mt-4 w-full py-2 rounded-lg border border-maroon-800 text-maroon-800 hover:bg-maroon-800 hover:text-white text-xs font-semibold uppercase tracking-wider transition">
+                                Reserve for Collection
+                            </button>
+                        </div>
+
+                        <div class="bg-white rounded-xl p-5 shadow-sm border border-cream-200 flex flex-col justify-between">
+                            <div>
+                                <div class="flex justify-between items-start gap-2">
+                                    <span class="bg-maroon-800 text-white text-[10px] font-bold uppercase px-2.5 py-1 rounded">Pre-Pack Deals</span>
+                                    <span class="font-serif text-xl font-bold text-maroon-800">£15.00</span>
+                                </div>
+                                <h3 class="font-serif font-bold text-lg text-stone-900 mt-3">Any 3 Pre-Packed products</h3>
+                                <p class="text-xs text-stone-600 mt-1.5 leading-relaxed">
+                                    Includes packs of Mince, Chicken Fillets, Burgers, Sausages, Bacon, and more. Mix &amp; match any 3 for just £15.00.
+                                </p>
+                            </div>
+                            <button onclick="reserveSpecial('Any 3 Pre-Packed products - £15.00')" class="mt-4 w-full py-2 rounded-lg border border-maroon-800 text-maroon-800 hover:bg-maroon-800 hover:text-white text-xs font-semibold uppercase tracking-wider transition">
+                                Reserve for Collection
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- =========================================================
+             PAGE 3: OUR RANGE
+        ========================================================== -->
+        <section id="page-range" class="page-section hidden py-12 sm:py-16 bg-cream-50">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="text-center max-w-2xl mx-auto mb-10">
+                    <span class="text-xs font-bold uppercase tracking-widest text-maroon-700">Farm-to-Fork Quality</span>
+                    <h1 class="font-serif text-3xl sm:text-4xl font-bold text-maroon-800 mt-1">OUR BUTCHERY RANGE</h1>
+                    <p class="text-sm text-stone-600 mt-2">
+                        Prepared fresh every morning at our Cushendall shop. Ask our butchers at the counter for custom cuts.
+                    </p>
+                </div>
+
+                <!-- Category Filter Buttons -->
+                <div class="flex flex-wrap justify-center gap-2 mb-10" id="range-filters">
+                    <button onclick="filterRange('all')" class="range-btn active bg-maroon-800 text-white text-xs font-bold uppercase tracking-wider px-4 py-2.5 rounded-lg transition">All Cuts</button>
+                    <button onclick="filterRange('beef')" class="range-btn bg-white text-stone-700 hover:bg-cream-200 border border-cream-300 text-xs font-bold uppercase tracking-wider px-4 py-2.5 rounded-lg transition">Prime Beef</button>
+                    <button onclick="filterRange('lamb')" class="range-btn bg-white text-stone-700 hover:bg-cream-200 border border-cream-300 text-xs font-bold uppercase tracking-wider px-4 py-2.5 rounded-lg transition">Glens Lamb</button>
+                    <button onclick="filterRange('pork')" class="range-btn bg-white text-stone-700 hover:bg-cream-200 border border-cream-300 text-xs font-bold uppercase tracking-wider px-4 py-2.5 rounded-lg transition">Pork &amp; Sausages</button>
+                    <button onclick="filterRange('poultry')" class="range-btn bg-white text-stone-700 hover:bg-cream-200 border border-cream-300 text-xs font-bold uppercase tracking-wider px-4 py-2.5 rounded-lg transition">Poultry &amp; Oven Ready</button>
+                </div>
+
+                <!-- Range Grid -->
+                <div id="range-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+                    <!-- Populated via JS -->
+                </div>
+            </div>
+        </section>
+
+        <!-- =========================================================
+             PAGE 4: CATERING
+        ========================================================== -->
+        <section id="page-catering" class="page-section hidden py-12 sm:py-16 bg-cream-50">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="text-center max-w-2xl mx-auto mb-12">
+                    <span class="text-xs font-bold uppercase tracking-widest text-maroon-700">Memorable Food for Any Occasion</span>
+                    <h1 class="font-serif text-3xl sm:text-4xl font-bold text-maroon-800 mt-1">EVENT &amp; FAMILY CATERING</h1>
+                    <p class="text-sm text-stone-600 mt-2">
+                        Whether you're hosting a family celebration, wedding reception, club dinner, or summer BBQ in the Glens, D. Kearney &amp; Sons supplies generous, crowd-pleasing meats and platters.
+                    </p>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-6 mb-12">
+                    <div class="bg-white rounded-xl p-6 shadow-sm border border-cream-200">
+                        <div class="w-11 h-11 rounded-lg bg-maroon-800 text-gold-400 flex items-center justify-center mb-4">
+                            <i data-lucide="flame" class="w-6 h-6"></i>
+                        </div>
+                        <h3 class="font-serif font-bold text-xl text-stone-900">Summer BBQ Packages</h3>
+                        <p class="text-xs sm:text-sm text-stone-600 mt-2 leading-relaxed">
+                            Hand-pressed steak burgers, award-winning pork sausages, marinated chicken skewers, ribs, and gourmet kebabs tailored to your guest count.
+                        </p>
+                        <ul class="mt-4 space-y-1.5 text-xs text-stone-700">
+                            <li class="flex items-center gap-2"><i data-lucide="check" class="w-4 h-4 text-maroon-800"></i> Packs for 10 to 150+ guests</li>
+                            <li class="flex items-center gap-2"><i data-lucide="check" class="w-4 h-4 text-maroon-800"></i> Custom marinades &amp; glazes</li>
+                        </ul>
+                    </div>
+
+                    <div class="bg-white rounded-xl p-6 shadow-sm border border-cream-200">
+                        <div class="w-11 h-11 rounded-lg bg-maroon-800 text-gold-400 flex items-center justify-center mb-4">
+                            <i data-lucide="utensils" class="w-6 h-6"></i>
+                        </div>
+                        <h3 class="font-serif font-bold text-xl text-stone-900">Roast Joints &amp; Carvery</h3>
+                        <p class="text-xs sm:text-sm text-stone-600 mt-2 leading-relaxed">
+                            Whole boned &amp; rolled topside of beef, honey-glazed gammon, stuffed turkey crowns, and leg of Glens lamb ready for your oven or chef.
+                        </p>
+                        <ul class="mt-4 space-y-1.5 text-xs text-stone-700">
+                            <li class="flex items-center gap-2"><i data-lucide="check" class="w-4 h-4 text-maroon-800"></i> Ideal for christenings &amp; anniversaries</li>
+                            <li class="flex items-center gap-2"><i data-lucide="check" class="w-4 h-4 text-maroon-800"></i> Cooking times &amp; carving advice included</li>
+                        </ul>
+                    </div>
+
+                    <div class="bg-white rounded-xl p-6 shadow-sm border border-cream-200">
+                        <div class="w-11 h-11 rounded-lg bg-maroon-800 text-gold-400 flex items-center justify-center mb-4">
+                            <i data-lucide="sparkles" class="w-6 h-6"></i>
+                        </div>
+                        <h3 class="font-serif font-bold text-xl text-stone-900">Cold Deli &amp; Buffet Platters</h3>
+                        <p class="text-xs sm:text-sm text-stone-600 mt-2 leading-relaxed">
+                            Freshly sliced home-cooked ham, roast beef, turkey breast, homemade sausage rolls, and savoury pies for community gatherings and wakes.
+                        </p>
+                        <ul class="mt-4 space-y-1.5 text-xs text-stone-700">
+                            <li class="flex items-center gap-2"><i data-lucide="check" class="w-4 h-4 text-maroon-800"></i> Prepared fresh on the morning of your event</li>
+                            <li class="flex items-center gap-2"><i data-lucide="check" class="w-4 h-4 text-maroon-800"></i> Local Glens delivery available</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Catering Enquiry Box -->
+                <div class="bg-maroon-800 rounded-2xl p-6 sm:p-10 text-white shadow-lg flex flex-col md:flex-row items-center justify-between gap-6">
+                    <div>
+                        <h2 class="font-serif text-2xl font-bold text-gold-400">Planning an Upcoming Event?</h2>
+                        <p class="text-sm text-cream-100 mt-1 max-w-xl">
+                            Call into our Mill Street shop or send us your date and estimated guest numbers for a tailored quote.
+                        </p>
+                    </div>
+                    <button onclick="navigateTo('contact')" class="bg-gold-500 hover:bg-gold-600 text-stone-950 font-bold text-xs uppercase tracking-wider px-6 py-3.5 rounded-lg shadow whitespace-nowrap transition">
+                        Request Catering Quote
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <!-- =========================================================
+             PAGE 5: WHOLESALE
+        ========================================================== -->
+        <section id="page-wholesale" class="page-section hidden py-12 sm:py-16 bg-cream-50">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
+                    <div class="lg:col-span-6 space-y-5">
+                        <span class="text-xs font-bold uppercase tracking-widest text-maroon-700">Trade &amp; Hospitality Supply</span>
+                        <h1 class="font-serif text-3xl sm:text-4xl font-bold text-maroon-800">
+                            SUPPLYING COUNTY ANTRIM'S FINEST VENUES
+                        </h1>
+                        <p class="text-sm sm:text-base text-stone-700 leading-relaxed">
+                            D. Kearney &amp; Sons is a trusted wholesale meat partner for hotels, restaurants, pubs, cafés, schools, and sporting clubs across the Causeway Coast and Glens.
+                        </p>
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 pt-2">
+                            <div class="bg-white p-4 rounded-xl border border-cream-200">
+                                <h3 class="font-bold text-sm text-maroon-800">Bespoke Portion Control</h3>
+                                <p class="text-xs text-stone-600 mt-1">Steaks, fillets, and diced meats cut to exact chef specifications.</p>
+                            </div>
+                            <div class="bg-white p-4 rounded-xl border border-cream-200">
+                                <h3 class="font-bold text-sm text-maroon-800">Full Traceability</h3>
+                                <p class="text-xs text-stone-600 mt-1">Farm-assured Northern Ireland beef, lamb, pork, and poultry.</p>
+                            </div>
+                            <div class="bg-white p-4 rounded-xl border border-cream-200">
+                                <h3 class="font-bold text-sm text-maroon-800">Reliable Refrigerated Delivery</h3>
+                                <p class="text-xs text-stone-600 mt-1">Scheduled morning deliveries across Cushendall, Ballymena, Ballycastle &amp; Larne.</p>
+                            </div>
+                            <div class="bg-white p-4 rounded-xl border border-cream-200">
+                                <h3 class="font-bold text-sm text-maroon-800">Dedicated Account Support</h3>
+                                <p class="text-xs text-stone-600 mt-1">Direct communication with our master butchers for seasonal menu planning.</p>
+                            </div>
+                        </div>
+                        <div class="pt-2">
+                            <button onclick="navigateTo('contact')" class="bg-maroon-800 hover:bg-maroon-900 text-white text-xs font-bold uppercase tracking-wider px-6 py-3.5 rounded-lg shadow transition">
+                                Open a Wholesale Trade Account
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="lg:col-span-6">
+                        <div class="rounded-2xl overflow-hidden shadow-lg border-4 border-white">
+                            <img 
+                                src="https://images.unsplash.com/photo-1588168333986-5078d3ae3976?auto=format&fit=crop&w=1000&q=80" 
+                                onerror="this.src='https://placehold.co/800x600/5c1224/ffffff?text=Wholesale+Butchery+Supply'"
+                                alt="Prime Beef Cuts for Hospitality" 
+                                class="w-full h-80 sm:h-96 object-cover"
+                            >
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- =========================================================
+             PAGE 6: LOCATIONS
+        ========================================================== -->
+        <section id="page-locations" class="page-section hidden py-12 sm:py-16 bg-cream-50">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="text-center max-w-2xl mx-auto mb-12">
+                    <span class="text-xs font-bold uppercase tracking-widest text-maroon-700">Visit Our Shop</span>
+                    <h1 class="font-serif text-3xl sm:text-4xl font-bold text-maroon-800 mt-1">OUR LOCATION IN CUSHENDALL</h1>
+                    <p class="text-sm text-stone-600 mt-2">
+                        Located in the heart of the village, just steps from the historic Curfew Tower.
+                    </p>
+                </div>
+
+                <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 bg-white rounded-2xl shadow-md border border-cream-200 overflow-hidden">
+                    <div class="lg:col-span-5 p-6 sm:p-8 flex flex-col justify-between">
+                        <div>
+                            <div class="inline-block bg-maroon-800 text-gold-400 text-xs font-bold uppercase tracking-wider px-3 py-1 rounded mb-3">
+                                Flagship Shop &bull; Est. 1920
+                            </div>
+                            <h2 class="font-serif text-2xl font-bold text-stone-900">D. Kearney &amp; Sons Butchers</h2>
+                            <p class="text-sm text-stone-600 mt-1">4 Mill Street, Cushendall, Ballymena, BT44 0RR</p>
+
+                            <div class="mt-6 space-y-4 text-sm">
+                                <div class="flex items-start gap-3">
+                                    <i data-lucide="phone" class="w-5 h-5 text-maroon-800 flex-shrink-0 mt-0.5"></i>
+                                    <div>
+                                        <div class="font-semibold text-stone-900">Telephone</div>
+                                        <a href="tel:02821771221" class="text-maroon-800 font-medium hover:underline">028 2177 1221</a>
+                                    </div>
+                                </div>
+
+                                <div class="flex items-start gap-3">
+                                    <i data-lucide="clock" class="w-5 h-5 text-maroon-800 flex-shrink-0 mt-0.5"></i>
+                                    <div>
+                                        <div class="font-semibold text-stone-900">Opening Hours</div>
+                                        <ul class="text-stone-600 text-xs sm:text-sm space-y-1 mt-1">
+                                            <li class="flex justify-between gap-6"><span>Monday – Friday:</span> <span class="font-medium text-stone-800">8:30am – 5:30pm</span></li>
+                                            <li class="flex justify-between gap-6"><span>Saturday:</span> <span class="font-medium text-stone-800">8:30am – 5:00pm</span></li>
+                                            <li class="flex justify-between gap-6"><span>Sunday:</span> <span class="font-medium text-maroon-800">Closed</span></li>
+                                        </ul>
+                                    </div>
+                                </div>
+
+                                <div class="flex items-start gap-3">
+                                    <i data-lucide="car" class="w-5 h-5 text-maroon-800 flex-shrink-0 mt-0.5"></i>
+                                    <div>
+                                        <div class="font-semibold text-stone-900">Parking &amp; Access</div>
+                                        <p class="text-xs sm:text-sm text-stone-600 mt-0.5">Convenient on-street parking directly outside on Mill Street and nearby village car parks.</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="mt-8 pt-5 border-t border-cream-200 flex flex-wrap gap-3">
+                            <a href="https://maps.google.com/?q=4+Mill+Street,+Cushendall,+BT44+0RR" target="_blank" rel="noopener noreferrer" class="flex-1 text-center bg-maroon-800 hover:bg-maroon-900 text-white text-xs font-bold uppercase tracking-wider py-3 px-4 rounded-lg transition">
+                                Get Directions
+                            </a>
+                            <button onclick="navigateTo('contact')" class="flex-1 text-center border border-maroon-800 text-maroon-800 hover:bg-maroon-50 text-xs font-bold uppercase tracking-wider py-3 px-4 rounded-lg transition">
+                                Message Shop
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Map Embed -->
+                    <div class="lg:col-span-7 min-h-[340px] bg-cream-200 relative">
+                        <iframe 
+                            title="D. Kearney & Sons Cushendall Map"
+                            src="https://www.openstreetmap.org/export/embed.html?bbox=-6.0680%2C55.0750%2C-6.0540%2C55.0820&layer=mapnik&marker=55.0785%2C-6.0610" 
+                            class="w-full h-full min-h-[360px] border-0"
+                            loading="lazy"
+                        ></iframe>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- =========================================================
+             PAGE 7: CONTACT US
+        ========================================================== -->
+        <section id="page-contact" class="page-section hidden py-12 sm:py-16 bg-cream-50">
+            <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="text-center mb-10">
+                    <span class="text-xs font-bold uppercase tracking-widest text-maroon-700">Get In Touch</span>
+                    <h1 class="font-serif text-3xl sm:text-4xl font-bold text-maroon-800 mt-1">CONTACT D. KEARNEY &amp; SONS</h1>
+                    <p class="text-sm text-stone-600 mt-2">
+                        Place an order for shop collection, enquire about catering or wholesale, or ask our butchers a question.
+                    </p>
+                </div>
+
+                <div class="bg-white rounded-2xl shadow-md border border-cream-200 p-6 sm:p-10">
+                    <form id="contact-form" onsubmit="handleContactSubmit(event)" class="space-y-5">
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+                            <div>
+                                <label for="contact-name" class="block text-xs font-bold uppercase tracking-wider text-stone-700 mb-1.5">Your Name *</label>
+                                <input type="text" id="contact-name" required placeholder="e.g. Seamus McAllister" class="w-full rounded-lg border border-stone-300 px-4 py-2.5 text-sm focus:border-maroon-800 focus:ring-1 focus:ring-maroon-800 outline-none">
+                            </div>
+                            <div>
+                                <label for="contact-phone" class="block text-xs font-bold uppercase tracking-wider text-stone-700 mb-1.5">Phone Number *</label>
+                                <input type="tel" id="contact-phone" required placeholder="e.g. 07700 900123" class="w-full rounded-lg border border-stone-300 px-4 py-2.5 text-sm focus:border-maroon-800 focus:ring-1 focus:ring-maroon-800 outline-none">
+                            </div>
+                        </div>
+
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+                            <div>
+                                <label for="contact-email" class="block text-xs font-bold uppercase tracking-wider text-stone-700 mb-1.5">Email Address</label>
+                                <input type="email" id="contact-email" placeholder="you@example.com" class="w-full rounded-lg border border-stone-300 px-4 py-2.5 text-sm focus:border-maroon-800 focus:ring-1 focus:ring-maroon-800 outline-none">
+                            </div>
+                            <div>
+                                <label for="contact-topic" class="block text-xs font-bold uppercase tracking-wider text-stone-700 mb-1.5">Enquiry Type</label>
+                                <select id="contact-topic" class="w-full rounded-lg border border-stone-300 px-4 py-2.5 text-sm bg-white focus:border-maroon-800 focus:ring-1 focus:ring-maroon-800 outline-none">
+                                    <option value="Shop Collection Order">Shop Collection Order / Weekly Special</option>
+                                    <option value="Catering Enquiry">Event &amp; Family Catering</option>
+                                    <option value="Wholesale Trade Enquiry">Wholesale / Hospitality Supply</option>
+                                    <option value="General Question">General Question</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <div>
+                            <label for="contact-message" class="block text-xs font-bold uppercase tracking-wider text-stone-700 mb-1.5">Your Message or Order Details *</label>
+                            <textarea id="contact-message" rows="4" required placeholder="Tell us what cuts, weekly specials, or catering options you'd like..." class="w-full rounded-lg border border-stone-300 px-4 py-2.5 text-sm focus:border-maroon-800 focus:ring-1 focus:ring-maroon-800 outline-none"></textarea>
+                        </div>
+
+                        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 pt-2">
+                            <p class="text-xs text-stone-500">
+                                Prefer to speak directly? Call us on <a href="tel:02821771221" class="font-bold text-maroon-800">028 2177 1221</a>.
+                            </p>
+                            <button type="submit" class="bg-maroon-800 hover:bg-maroon-900 text-white font-bold text-xs uppercase tracking-wider px-7 py-3.5 rounded-lg shadow transition">
+                                Send Message to Shop
+                            </button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- MAROON FOOTER -->
+    <footer class="bg-maroon-900 text-cream-100 border-t-4 border-gold-500 mt-auto">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 items-start">
+                <!-- Brand Info -->
+                <div class="flex items-start gap-3.5">
+                    <div class="w-12 h-12 rounded-full bg-white p-1 flex-shrink-0">
+                       <img
+                        src="C:\Users\james\OneDrive\Pictures\Camera Roll\butcgherslogo.png"
+                        alt="D. Kearney &amp; Sons Cushendall Est. 1920 crest"
+                        class="w-full h-full object-contain rounded-full"
+                    />
+                    </div>
+                    <div>
+                        <h3 class="font-serif font-bold text-lg text-white tracking-wide">D. KEARNEY &amp; SONS</h3>
+                        <p class="text-xs text-cream-200 mt-1">4 Mill Street, Cushendall, BT44 0RR</p>
+                        <p class="text-xs text-cream-200 mt-0.5">Tel: <a href="tel:02821771221" class="text-gold-400 hover:underline">028 2177 1221</a></p>
+                        <p class="text-xs text-cream-300 mt-0.5">Mon–Sat: 8:30am – 5:30pm</p>
+                    </div>
+                </div>
+
+                <!-- Quick Links -->
+                <div>
+                    <h4 class="text-xs font-bold uppercase tracking-widest text-gold-400 mb-3">Quick Navigation</h4>
+                    <div class="grid grid-cols-2 gap-2 text-xs">
+                        <button onclick="navigateTo('home')" class="text-left text-cream-200 hover:text-white transition">Home</button>
+                        <button onclick="navigateTo('range')" class="text-left text-cream-200 hover:text-white transition">Our Range</button>
+                        <button onclick="navigateTo('specials')" class="text-left text-cream-200 hover:text-white transition">Weekly Specials</button>
+                        <button onclick="navigateTo('locations')" class="text-left text-cream-200 hover:text-white transition">Locations</button>
+                        <button onclick="navigateTo('catering')" class="text-left text-cream-200 hover:text-white transition">Catering</button>
+                        <button onclick="navigateTo('contact')" class="text-left text-cream-200 hover:text-white transition">Contact Us</button>
+                        <button onclick="navigateTo('wholesale')" class="text-left text-cream-200 hover:text-white transition">Wholesale</button>
+                    </div>
+                </div>
+
+                <!-- Social & Heritage -->
+                <div>
+                    <h4 class="text-xs font-bold uppercase tracking-widest text-gold-400 mb-3">Follow Our Weekly Deals</h4>
+                    <p class="text-xs text-cream-200 leading-relaxed">
+                        Check our Instagram and Facebook pages every week for fresh counter specials and seasonal hampers.
+                    </p>
+                    <div class="mt-4 flex items-center gap-3">
+                        <button onclick="navigateTo('specials')" class="inline-flex items-center gap-1.5 bg-maroon-800 hover:bg-maroon-700 border border-maroon-700 px-3.5 py-2 rounded-lg text-xs font-semibold text-white transition">
+                            <i data-lucide="instagram" class="w-4 h-4 text-gold-400"></i>
+                            <span>@dkearneyandsons</span>
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="border-t border-maroon-800 mt-8 pt-6 text-center text-xs text-cream-300">
+                &copy; <span id="current-year">2026</span> D. Kearney &amp; Sons Butchers, Cushendall. All Rights Reserved.
+            </div>
+        </div>
+    </footer>
+
+    <!-- FULL HISTORY STORY MODAL -->
+    <div id="history-modal" class="fixed inset-0 z-50 hidden bg-stone-950/75 backdrop-blur-sm flex items-center justify-center p-4">
+        <div class="bg-white rounded-2xl max-w-2xl w-full max-h-[85vh] overflow-y-auto shadow-2xl border border-cream-300 p-6 sm:p-8 relative">
+            <button onclick="closeHistoryModal()" class="absolute top-4 right-4 p-2 rounded-lg text-stone-500 hover:bg-cream-100 hover:text-stone-900">
+                <i data-lucide="x" class="w-5 h-5"></i>
+            </button>
+            <span class="text-xs font-bold uppercase tracking-widest text-maroon-700">Cushendall Heritage</span>
+            <h2 class="font-serif text-2xl sm:text-3xl font-bold text-maroon-800 mt-1">Over a Century on Mill Street (1920 – Present)</h2>
+            <div class="space-y-4 text-sm text-stone-700 leading-relaxed mt-4">
+                <p>
+                    When D. Kearney &amp; Sons first opened its doors in Cushendall in 1920, the Glens of Antrim was a tight-knit farming community where local provenance wasn't a trend—it was simply how people lived.
+                </p>
+                <p>
+                    Across four generations, our family has maintained close relationships with local hill and valley farmers around Cushendall, Waterfoot, Cushendun, and Cargan. By selecting livestock personally and maturing our beef on the bone, we ensure tenderness and flavour that mass-produced meat simply cannot match.
+                </p>
+                <p>
+                    Today, our distinctive maroon shopfront on Mill Street remains a bustling hub of village life—blending our 1920 sausage and curing recipes with convenient oven-ready family meals like our popular Garlic, Pepper &amp; Sweet Chilli Chicken Kievs.
+                </p>
+            </div>
+            <div class="mt-6 pt-4 border-t border-cream-200 flex justify-end">
+                <button onclick="closeHistoryModal()" class="bg-maroon-800 text-white text-xs font-bold uppercase tracking-wider px-5 py-2.5 rounded-lg">
+                    Close Story
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- CUSTOM NOTIFICATION TOAST (Replaces alert()) -->
+    <div id="toast-box" class="fixed bottom-5 right-5 z-50 hidden max-w-sm bg-maroon-900 text-white border border-gold-500 rounded-xl shadow-2xl p-4 flex items-start gap-3">
+        <i data-lucide="check-circle-2" class="w-5 h-5 text-gold-400 flex-shrink-0 mt-0.5"></i>
+        <div class="text-xs leading-relaxed" id="toast-message"></div>
+    </div>
+
+    <!-- JAVASCRIPT LOGIC -->
+    <script>
+        // Product Range Data
+        const rangeProducts = [
+            {
+                category: 'beef',
+                title: '28-Day Dry-Aged Ribeye & Sirloin',
+                subtitle: 'Prime Antrim Grass-Fed Beef',
+                desc: 'Hand-selected local beef matured on the bone for rich marbling and unmatched tenderness.',
+                badge: 'Customer Favourite'
+            },
+            {
+                category: 'beef',
+                title: 'Extra-Lean Steak Mince & Braising Beef',
+                subtitle: 'Prepared Fresh Daily',
+                desc: 'Minced fresh throughout the day from prime chuck and round cuts—ideal for homemade pies and stews.',
+                badge: 'Daily Essential'
+            },
+            {
+                category: 'lamb',
+                title: 'Glens of Antrim Hill Lamb',
+                subtitle: 'Seasonal Local Lamb',
+                desc: 'Succulent gigot chops, rack of lamb, and whole roasting legs reared on the heather hills of Antrim.',
+                badge: 'Local Heritage'
+            },
+            {
+                category: 'pork',
+                title: '1920 Recipe Pork Sausages',
+                subtitle: 'Award-Winning Handmade Links',
+                desc: 'Made in-house using prime shoulder pork and our century-old seasoning blend.',
+                badge: 'Award Winner'
+            },
+            {
+                category: 'pork',
+                title: 'Dry-Cured Back Bacon & Gammon',
+                subtitle: 'Traditional Cure',
+                desc: 'Thick-cut unsmoked and smoked back bacon rashers plus whole horseshoe gammon joints.',
+                badge: 'House Cured'
+            },
+            {
+                category: 'poultry',
+                title: 'Stuffed Chicken Kievs & Stir-Frys',
+                subtitle: 'Kitchen-Ready Range',
+                desc: 'Plump Irish chicken breast fillets hand-stuffed with Garlic Butter, Peppercorn, or Sweet Chilli.',
+                badge: 'Weekly Special'
+            }
+        ];
+
+        // Navigation Controller
+        function navigateTo(pageId) {
+            // Hide all sections
+            document.querySelectorAll('.page-section').forEach(sec => sec.classList.add('hidden'));
+            
+            // Show target section
+            const target = document.getElementById('page-' + pageId);
+            if (target) {
+                target.classList.remove('hidden');
+            }
+
+            // Update desktop active nav styling
+            document.querySelectorAll('.nav-link').forEach(btn => {
+                if (btn.getAttribute('data-nav') === pageId) {
+                    btn.classList.add('active');
+                } else {
+                    btn.classList.remove('active');
+                }
+            });
+
+            // Update mobile active nav styling
+            document.querySelectorAll('[data-nav-mobile]').forEach(btn => {
+                if (btn.getAttribute('data-nav-mobile') === pageId) {
+                    btn.classList.add('bg-maroon-50', 'text-maroon-800');
+                    btn.classList.remove('text-stone-700');
+                } else {
+                    btn.classList.remove('bg-maroon-50', 'text-maroon-800');
+                    btn.classList.add('text-stone-700');
+                }
+            });
+
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        }
+
+        // Mobile Menu Toggle
+        function toggleMobileMenu() {
+            const menu = document.getElementById('mobile-menu');
+            menu.classList.toggle('hidden');
+        }
+
+        // Render Range Products
+        function filterRange(category) {
+            // Update filter buttons
+            document.querySelectorAll('.range-btn').forEach(btn => {
+                btn.classList.remove('bg-maroon-800', 'text-white');
+                btn.classList.add('bg-white', 'text-stone-700', 'border', 'border-cream-300');
+            });
+            event.target.classList.remove('bg-white', 'text-stone-700', 'border', 'border-cream-300');
+            event.target.classList.add('bg-maroon-800', 'text-white');
+
+            renderRangeGrid(category);
+        }
+
+        function renderRangeGrid(category = 'all') {
+            const grid = document.getElementById('range-grid');
+            if (!grid) return;
+
+            const filtered = category === 'all' 
+                ? rangeProducts 
+                : rangeProducts.filter(item => item.category === category);
+
+            grid.innerHTML = filtered.map(item => `
+                <div class="bg-white rounded-xl p-6 shadow-sm border border-cream-200 flex flex-col justify-between hover:shadow-md transition">
+                    <div>
+                        <span class="inline-block bg-cream-200 text-maroon-800 text-[10px] font-bold uppercase tracking-wider px-2.5 py-1 rounded">
+                            ${item.badge}
+                        </span>
+                        <h3 class="font-serif font-bold text-lg text-stone-900 mt-3">${item.title}</h3>
+                        <p class="text-xs font-semibold text-maroon-700 mt-0.5">${item.subtitle}</p>
+                        <p class="text-xs sm:text-sm text-stone-600 mt-2.5 leading-relaxed">${item.desc}</p>
+                    </div>
+                    <button onclick="reserveSpecial('${item.title}')" class="mt-5 w-full py-2.5 rounded-lg border border-maroon-800 text-maroon-800 hover:bg-maroon-800 hover:text-white text-xs font-bold uppercase tracking-wider transition">
+                        Enquire / Pre-Order
+                    </button>
+                </div>
+            `).join('');
+        }
+
+        // Pre-fill Contact Form for Special/Item Reservation
+        function reserveSpecial(itemName) {
+            navigateTo('contact');
+            const topicSelect = document.getElementById('contact-topic');
+            const msgBox = document.getElementById('contact-message');
+            if (topicSelect) topicSelect.value = 'Shop Collection Order';
+            if (msgBox) {
+                msgBox.value = `Hi D. Kearney & Sons, I would like to reserve "${itemName}" for collection at your Cushendall shop.`;
+                msgBox.focus();
+            }
+            showToast(`Pre-filled your enquiry for "${itemName}". Complete your name & phone number below.`);
+        }
+
+        // Allow User to Preview Their Own Shopfront Photo in History Section
+        let nextPhotoSlot = 1;
+        function previewCustomShopPhoto(event) {
+            const file = event.target.files[0];
+            if (!file) return;
+            const reader = new FileReader();
+            reader.onload = function(e) {
+                const targetImg = document.getElementById('history-img-' + nextPhotoSlot);
+                if (targetImg) {
+                    targetImg.src = e.target.result;
+                    showToast(`Updated History Gallery Photo #${nextPhotoSlot} with your uploaded image!`);
+                    nextPhotoSlot = nextPhotoSlot === 1 ? 2 : 1;
+                }
+            };
+            reader.readAsDataURL(file);
+        }
+
+        // History Modal Controls
+        function openHistoryModal() {
+            document.getElementById('history-modal').classList.remove('hidden');
+        }
+        function closeHistoryModal() {
+            document.getElementById('history-modal').classList.add('hidden');
+        }
+
+        // Contact Form Submission
+        function handleContactSubmit(event) {
+            event.preventDefault();
+            const name = document.getElementById('contact-name').value;
+            showToast(`Thank you, ${name}! Your message has been sent to D. Kearney & Sons in Cushendall. We will be in touch shortly.`);
+            event.target.reset();
+        }
+
+        // Custom Toast Message Box
+        let toastTimer;
+        function showToast(message) {
+            const box = document.getElementById('toast-box');
+            const msgEl = document.getElementById('toast-message');
+            msgEl.textContent = message;
+            box.classList.remove('hidden');
+            clearTimeout(toastTimer);
+            toastTimer = setTimeout(() => {
+                box.classList.add('hidden');
+            }, 5000);
+        }
+
+        // Initialize Icons & Range on Load
+        window.addEventListener('DOMContentLoaded', () => {
+            lucide.createIcons();
+            renderRangeGrid('all');
+            document.getElementById('current-year').textContent = new Date().getFullYear();
+        });
+    </script>
+</body>
+</html>
